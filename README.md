@@ -1,2 +1,2 @@
-# Bing-l-kurtar
+# Bingolu kurtar
 Bingölü kurtar game
